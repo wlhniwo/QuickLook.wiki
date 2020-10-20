@@ -8,5 +8,3 @@
  - Markdown file (`.md`, `.markdown`)
  - All kinds of text files (determined by file content)
  - ...and even more with the help of installable [plugins](Available-Plugins)
-
-* _test_don't mind it_
